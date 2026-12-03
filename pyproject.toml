@@ -1,0 +1,11 @@
+[project]
+name = "bondpricer"
+version = "0.1.0"
+description = "Deterministic fixed-rate bond pricing engine"
+requires-python = ">=3.12"
+# Exact pins for reproducible builds live in requirements.txt.
+dependencies = ["numpy"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
